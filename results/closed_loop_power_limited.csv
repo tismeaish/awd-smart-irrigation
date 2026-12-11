@@ -1,0 +1,6 @@
+policy,water_mm,hrs_below_critical,pump_starts,saving_vs_B_%,saving_vs_C_%
+A_manual_schedule,1615.0,129.6,359.0,11.8,15.1
+B_basic_threshold,1834.0,4.4,31.4,0.0,3.7
+C_stage_threshold,1904.2,0.6,39.0,-3.8,0.0
+D_predictive_awd,1907.2,0.4,49.8,-4.0,-0.2
+E_predictive_oracle,1876.6,0.8,45.8,-2.3,1.4

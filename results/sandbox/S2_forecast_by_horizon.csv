@@ -1,0 +1,8 @@
+,A_unseen_soils,A_unseen_soils,A_unseen_soils,A_unseen_soils,A_unseen_soils,A_unseen_soils,A_unseen_soils,B_shifted_soils,B_shifted_soils,B_shifted_soils,B_shifted_soils,B_shifted_soils,B_shifted_soils,B_shifted_soils
+,MAE_h1,MAE_h3,MAE_h6,MAE_h12,MAE_h24,MAE,trigger_F1,MAE_h1,MAE_h3,MAE_h6,MAE_h12,MAE_h24,MAE,trigger_F1
+model,,,,,,,,,,,,,,
+1_Persistence,0.427,0.658,0.989,1.641,2.793,1.66,0.0,0.482,0.898,1.498,2.584,4.227,2.541,0.0
+3_WaterBalance_linear,0.427,0.61,0.847,1.266,1.894,1.253,0.0,0.464,0.759,1.103,1.597,2.349,1.559,0.0
+4_Ridge_direct,0.404,0.56,0.75,1.078,1.68,1.094,0.012,0.446,0.753,1.077,1.55,2.399,1.545,0.0
+5_XGBoost_direct,0.358,0.413,0.466,0.594,0.835,0.607,0.502,0.437,0.558,0.682,0.929,1.436,0.948,0.446
+8_Physics_greybox,0.297,0.377,0.444,0.595,0.864,0.601,0.724,0.449,0.603,0.762,1.113,1.705,1.114,0.737

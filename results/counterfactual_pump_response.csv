@@ -1,0 +1,4 @@
+VWC gained from the scheduled pumping (forecast with - without),h6,h12,h24
+water_balance,0.86,1.82,3.59
+ridge_direct,-7.47,-13.64,-16.68
+xgboost_direct,0.0,0.0,0.0

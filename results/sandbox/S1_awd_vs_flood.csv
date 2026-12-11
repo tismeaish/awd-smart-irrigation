@@ -1,0 +1,7 @@
+,,flood_irr_mm,flood_irr_mm,flood_irr_mm,awd_irr_mm,awd_irr_mm,awd_irr_mm,saving_%,saving_%,saving_%,awd_hrs_stress,awd_hrs_stress,awd_hrs_stress,awd_ponded_%,awd_ponded_%,awd_ponded_%
+,,mean,min,max,mean,min,max,mean,min,max,mean,min,max,mean,min,max
+soil_family,regime,,,,,,,,,,,,,,,
+normal soils,dry_season_rain_x0.1,881.0,649.0,1089.0,717.3,529.0,904.0,18.4,9.3,22.6,0.0,0,0,77.9,73.5,83.6
+normal soils,recorded_rain,345.0,87.0,570.0,213.8,53.0,423.0,41.1,25.8,66.1,0.0,0,0,91.3,79.5,100.0
+shifted soils,dry_season_rain_x0.1,1660.8,1427.0,1889.0,1217.0,1071.0,1348.0,26.6,22.2,29.4,0.0,0,0,63.2,58.1,68.5
+shifted soils,recorded_rain,1120.2,930.0,1407.0,656.8,524.0,788.0,41.5,34.1,44.3,0.0,0,0,67.8,64.2,71.8

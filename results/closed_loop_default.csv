@@ -1,0 +1,6 @@
+policy,pump_min,water_m3,water_mm,pump_starts,hrs_below_critical,hrs_dry_in_no_awd_stage,mean_vwc,saving_vs_A_%,saving_vs_B_%,saving_vs_C_%
+A_manual_schedule,8975.0,807.7,1615.0,359,330,664,15.6,0.0,20.1,22.2
+B_basic_threshold,11232.0,1010.9,2022.0,33,0,272,19.8,-25.1,0.0,2.6
+C_stage_threshold,11535.0,1038.2,2076.0,56,0,1,20.79,-28.5,-2.7,0.0
+D_predictive_awd,11578.0,1042.0,2084.0,87,0,6,20.88,-29.0,-3.1,-0.4
+E_predictive_oracle,11420.0,1027.8,2056.0,88,0,33,20.56,-27.2,-1.7,1.0

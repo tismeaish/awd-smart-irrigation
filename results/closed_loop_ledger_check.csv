@@ -1,0 +1,5 @@
+policy,ledger_estimated_saving_min,true_saving_min,ledger_error_%_of_season_water
+B_basic_threshold,-429,0,-3.8
+C_stage_threshold,-496,-303,-1.7
+D_predictive_awd,-576,-346,-2.0
+E_predictive_oracle,-428,-188,-2.1

@@ -1,0 +1,9 @@
+trained_on,model,true_effect_cm,model_effect_cm,corr_with_truth
+varied irrigation (awd_random),3_WaterBalance_linear,12.028,8.269,0.878
+varied irrigation (awd_random),4_Ridge_direct,12.028,10.514,0.847
+varied irrigation (awd_random),5_XGBoost_direct,12.028,11.497,0.966
+varied irrigation (awd_random),8_Physics_greybox,12.028,12.11,0.998
+fixed rule (awd),3_WaterBalance_linear,12.028,8.664,0.886
+fixed rule (awd),4_Ridge_direct,12.028,11.259,0.847
+fixed rule (awd),5_XGBoost_direct,12.028,9.917,0.977
+fixed rule (awd),8_Physics_greybox,12.028,12.194,0.997

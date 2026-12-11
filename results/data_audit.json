@@ -1,0 +1,13 @@
+{
+  "hours": 2160,
+  "days": 90,
+  "flagged_15min_records": 259,
+  "total_rain_mm": 765.0,
+  "rain_days_gt1mm": 60,
+  "mean_pump_min_per_day": 179.6,
+  "median_gap_between_irrigations_h": 3.0,
+  "sm_at_irrigation_median": 18.46,
+  "sm_overall_median": 18.61,
+  "et0_recomputed_mean_mm_day": 4.66,
+  "et0_dataset_mean_mm_day": 0.8
+}

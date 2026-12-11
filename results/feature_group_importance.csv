@@ -1,0 +1,11 @@
+,Ridge_direct,XGBoost_direct
+planned pump minutes,4.6631,0.0
+current VWC level,0.1495,0.0007
+FORECAST temp / RH / VPD,0.0768,0.0112
+time of day,0.0768,0.0
+FORECAST ETc,0.0556,0.0
+"recent VWC trend (d1,d3,d6,d24,min24)",0.0207,0.0185
+past ETc / temp / VPD,0.0031,0.0
+past rain,0.0001,-0.0022
+irrigation history,-0.0024,-0.0005
+FORECAST rain,-0.0092,-0.0061

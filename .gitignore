@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.pyc
+.venv/
+Irrigation_Dataset/*.csv
+results/models/
+*.joblib
+results_full_run.log
+results/sandbox_run.log
+desktop.ini

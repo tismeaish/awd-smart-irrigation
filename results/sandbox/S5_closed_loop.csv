@@ -1,0 +1,11 @@
+regime,policy,irrigation_mm,overflow_mm,pump_starts,hrs_stress,hrs_dry_in_flood_stage,saving_vs_flood_%,saving_vs_threshold_AWD_%
+dry_season_rain_x0.1,flood (farmer 3->8 cm),1236.2,0.0,23.4,0.0,0.0,0.0,-28.0
+dry_season_rain_x0.1,"predictive AWD, local model",955.1,0.0,17.2,0.0,1.0,21.3,-0.3
+dry_season_rain_x0.1,"predictive AWD, local, perfect fc",953.6,0.0,17.2,0.0,0.8,21.5,-0.1
+dry_season_rain_x0.1,"predictive AWD, pooled model",954.5,0.0,17.2,0.0,1.0,21.4,-0.2
+dry_season_rain_x0.1,threshold AWD,951.1,0.0,17.1,0.0,0.6,21.5,0.0
+recorded_rain,flood (farmer 3->8 cm),669.8,0.2,12.9,0.0,0.0,0.0,-75.1
+recorded_rain,"predictive AWD, local model",409.1,0.0,8.9,0.0,0.5,41.5,1.0
+recorded_rain,"predictive AWD, local, perfect fc",374.0,0.0,8.6,0.0,0.6,46.4,7.8
+recorded_rain,"predictive AWD, pooled model",406.6,0.0,8.8,0.0,0.5,41.7,1.2
+recorded_rain,threshold AWD,411.1,0.0,8.9,0.0,0.5,40.9,0.0
