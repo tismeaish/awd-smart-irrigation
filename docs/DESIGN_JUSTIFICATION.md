@@ -122,17 +122,6 @@ The decision rules (`awd_realdata/decision.py`), in order:
 | Dashboard, explanations, season reports, multi-field comparison | **Cloud** | For farmers, extension officers and researchers. |
 | Parameter push (thresholds, stage calendar) | **Cloud → edge** | Over-the-air updates without visiting the field. |
 
-**Points to make honestly in a viva:**
-
-- **The decision arithmetic itself is tiny.** A 7-coefficient rollout over 24 steps could run on the ESP8266. The cloud is justified by *data and learning* (forecast ingestion, history, retraining, the ledger, fleet learning), not by heavy inference.
-- **The system already depends on the cloud.** The original hardware uploads to ThingSpeak every 15 min, so adding compute there adds no new dependency.
-- **Latency is not an issue.** VWC changes about 0.1–0.2 points per hour, and decisions are hourly.
-- **Outage behaviour is safe.** If no command arrives within 2 h, the edge runs `EDGE_FALLBACK` (basic threshold plus refill). The worst case is the farmer rule, never no irrigation.
-- **Measured value of the forecast here: about 0 to 1.6% water** versus the stage-aware rule (§6). So the cloud's main contribution on *this* dataset is supervision and learning: the ledger, recalibration and retraining. The forecast's share of the savings is expected to grow with:
-  - better forecasts (perfect forecasts already double the benefit),
-  - larger, less frequent rain events,
-  - rationed three-phase power,
-  - manual or less frequent operation.
 
 ## 6. Closed-loop feedback and water savings
 
